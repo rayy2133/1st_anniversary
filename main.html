@@ -112,13 +112,13 @@
     const galleryData = [];
 
     for (let i=1;i<=86;i++) {
-      galleryData.push({type:"chung", src:`all_pic/anh (${i}).jpg`});
+      galleryData.push({type:"chung", src:`all_pic/anh%(${i}).jpg`});
     }
     for (let i=1;i<=54;i++) {
-      galleryData.push({type:"rieng", src:`our_pic/anh1 (${i}).jpg`});
+      galleryData.push({type:"rieng", src:`our_pic/anh1%(${i}).jpg`});
     }
     for (let i=1;i<=4;i++) {
-      galleryData.push({type:"video", src:`video/video (${i}).mp4`, thumb:`video/video (${i}).mp4`});
+      galleryData.push({type:"video", src:`video/video%(${i}).mp4`, thumb:`video/video%(${i}).mp4`});
     }
 
     let currentIndex = 0;
